@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Download Bunker Guard untuk Android dan Windows. Game text-input survival di mana kamu menjaga bunker dari ancaman luar. Gratis!">
+  <meta name="theme-color" content="#0a0a0f">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/icon.png">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Bunker Guard — Download Game Gratis">
+  <meta property="og:description" content="Game text-input survival pixel art. Jaga bunker, periksa pengunjung, buat keputusan kritis.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/screenshots/ss-01.png">
+
+  <title>Bunker Guard — Download Game Gratis</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Skip to content (a11y) -->
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- ============================================
+       NAVBAR
+       ============================================ -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="navbar__inner">
+
+      <!-- Brand -->
+      <a href="#" class="navbar__brand" aria-label="Bunker Guard Home">
+        <!-- Brand logo (user-supplied PNG, transparent bg) -->
+        <img src="assets/images/logo.png" alt="Bunker Guard" class="navbar__brand-logo">
+      </a>
+
+      <!-- Desktop Links -->
+      <div class="navbar__links">
+        <a href="#screenshots" class="navbar__link" data-i18n="nav.screenshots">Screenshots</a>
+        <a href="#download" class="navbar__link" data-i18n="nav.download">Download</a>
+        <a href="#about" class="navbar__link" data-i18n="nav.about">Tentang</a>
+        <a href="#faq" class="navbar__link" data-i18n="nav.faq">FAQ</a>
+        <a href="#contact" class="navbar__link" data-i18n="nav.contact">Kontak</a>
+      </div>
+
+      <!-- Actions -->
+      <div class="navbar__actions">
+        <!-- Language Toggle -->
+        <div class="lang-toggle" role="group" aria-label="Language selector">
+          <button class="lang-toggle__btn active" data-lang="id" aria-label="Bahasa Indonesia">ID</button>
+          <button class="lang-toggle__btn" data-lang="en" aria-label="English">EN</button>
+        </div>
+
+        <!-- Hamburger (mobile) -->
+        <button class="navbar__hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="navbar__mobile-menu" role="menu">
+      <a href="#screenshots" class="navbar__link" role="menuitem" data-i18n="nav.screenshots">Screenshots</a>
+      <a href="#download" class="navbar__link" role="menuitem" data-i18n="nav.download">Download</a>
+      <a href="#about" class="navbar__link" role="menuitem" data-i18n="nav.about">Tentang</a>
+      <a href="#faq" class="navbar__link" role="menuitem" data-i18n="nav.faq">FAQ</a>
+      <a href="#contact" class="navbar__link" role="menuitem" data-i18n="nav.contact">Kontak</a>
+      <div class="lang-toggle" role="group" aria-label="Language selector">
+        <button class="lang-toggle__btn active" data-lang="id">ID</button>
+        <button class="lang-toggle__btn" data-lang="en">EN</button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- ============================================
+         HERO SECTION
+         ============================================ -->
+    <section id="hero" class="hero">
+      <!-- Background -->
+      <div class="hero__bg">
+        <img src="assets/images/hero-bg.png" alt="" width="1920" height="1080" aria-hidden="true">
+      </div>
+
+      <!-- Scanline overlay -->
+      <div class="hero__scanlines" aria-hidden="true"></div>
+
+      <!-- Particles -->
+      <div class="hero__particles" aria-hidden="true"></div>
+
+      <!-- Content -->
+      <div class="hero__content">
+        <div class="hero__badge" data-animate="fade-up">
+          <span data-i18n="hero.badge">🎮 Tersedia untuk</span>
+          <strong data-i18n="hero.badge_platforms">Android & Windows</strong>
+        </div>
+
+        <h1 class="hero__title" data-animate="fade-up" data-delay="100">
+          <span class="hero__title-accent" aria-hidden="true"></span>
+          <span class="hero__title-main" data-i18n="hero.title">BUNKER GUARD</span>
+          <span class="hero__title-sub">TEXT-INPUT SURVIVAL GAME</span>
+        </h1>
+
+        <p class="hero__subtitle" data-animate="fade-up" data-delay="200"
+           data-i18n="hero.subtitle">
+          Jaga bunker dari ancaman luar. Periksa pengunjung, ajukan pertanyaan,
+          dan putuskan siapa yang boleh masuk — dan siapa yang harus ditolak.
+        </p>
+
+        <div class="hero__actions" data-animate="fade-up" data-delay="300">
+          <a href="#download" class="btn btn--primary" data-i18n="hero.cta">
+            Download Sekarang
+          </a>
+          <a href="#screenshots" class="btn btn--secondary" data-i18n="hero.cta_secondary">
+            Lihat Screenshots
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         SCREENSHOTS SECTION
+         ============================================ -->
+    <section id="screenshots" class="section section--alt">
+      <div class="container">
+        <div class="section__header" data-animate="fade-up">
+          <h2 class="section__heading" data-i18n="screenshots.heading">Screenshots</h2>
+          <p class="section__subheading" data-i18n="screenshots.subheading">
+            Intip gameplay Bunker Guard sebelum download
+          </p>
+        </div>
+
+        <!-- Carousel wrapper -->
+        <div class="screenshots__carousel" data-animate="fade-up" data-delay="100">
+          <!-- Nav arrows -->
+          <button class="screenshots__nav screenshots__nav--prev" aria-label="Previous screenshots">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button class="screenshots__nav screenshots__nav--next" aria-label="Next screenshots">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+
+          <!-- Scrollable track -->
+          <div class="screenshots__track" id="screenshots-track">
+            <!-- Screenshot 1 — Main Menu -->
+            <div class="screenshots__item"
+                 role="button" tabindex="0" aria-label="View screenshot 1">
+              <img src="assets/images/screenshots/ss-01.png"
+                   alt="Bunker Guard Main Menu — Pixel art bunker with vault door"
+                   width="1280" height="720" loading="lazy">
+              <div class="screenshots__overlay">
+                <span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6M8 11h6"/></svg>
+                  Main Menu
+                </span>
+              </div>
+            </div>
+
+            <!-- Screenshot 2 — Gameplay Karen -->
+            <div class="screenshots__item"
+                 role="button" tabindex="0" aria-label="View screenshot 2">
+              <img src="assets/images/screenshots/ss-02.png"
+                   alt="Bunker Guard Gameplay — NPC Karen talking through monitor"
+                   width="1280" height="720" loading="lazy">
+              <div class="screenshots__overlay">
+                <span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6M8 11h6"/></svg>
+                  Gameplay
+                </span>
+              </div>
+            </div>
+
+            <!-- Screenshot 3 — Gameplay Darek -->
+            <div class="screenshots__item"
+                 role="button" tabindex="0" aria-label="View screenshot 3">
+              <img src="assets/images/screenshots/ss-03.png"
+                   alt="Bunker Guard Gameplay — Inspecting visitor Darek"
+                   width="1280" height="720" loading="lazy">
+              <div class="screenshots__overlay">
+                <span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6M8 11h6"/></svg>
+                  Gameplay
+                </span>
+              </div>
+            </div>
+
+            <!-- Screenshot 4 — Doppelganger Hesper -->
+            <div class="screenshots__item"
+                 role="button" tabindex="0" aria-label="View screenshot 4">
+              <img src="assets/images/screenshots/ss-04.png"
+                   alt="Bunker Guard Gameplay — Doppelganger Hesper revealed"
+                   width="1280" height="720" loading="lazy">
+              <div class="screenshots__overlay">
+                <span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6M8 11h6"/></svg>
+                  Doppelganger
+                </span>
+              </div>
+            </div>
+
+            <!-- Screenshot 5 — Sela scene -->
+            <div class="screenshots__item"
+                 role="button" tabindex="0" aria-label="View screenshot 5">
+              <img src="assets/images/screenshots/ss-05.png"
+                   alt="Bunker Guard Gameplay — Dramatic scene with Sela"
+                   width="1280" height="720" loading="lazy">
+              <div class="screenshots__overlay">
+                <span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6M8 11h6"/></svg>
+                  Gameplay
+                </span>
+              </div>
+            </div>
+
+            <!-- Screenshot 6 — Daily News -->
+            <div class="screenshots__item"
+                 role="button" tabindex="0" aria-label="View screenshot 6">
+              <img src="assets/images/screenshots/ss-06.png"
+                   alt="Bunker Guard Gameplay — Daily News clue system"
+                   width="1280" height="720" loading="lazy">
+              <div class="screenshots__overlay">
+                <span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6M8 11h6"/></svg>
+                  Daily News
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dot indicators -->
+          <div class="screenshots__dots" id="screenshots-dots"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         DOWNLOAD SECTION
+         ============================================ -->
+    <section id="download" class="section">
+      <div class="container">
+        <div class="section__header" data-animate="fade-up">
+          <h2 class="section__heading" data-i18n="download.heading">Download</h2>
+          <p class="section__subheading" data-i18n="download.subheading">
+            Pilih platform dan versi yang sesuai device kamu
+          </p>
+        </div>
+
+        <div class="download__grid">
+          <!-- Android Card -->
+          <div class="download__card" data-animate="fade-up" data-delay="100">
+            <div class="download__card-header">
+              <div class="download__card-icon">
+                <!-- Android SVG -->
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M17.6 11.48V11a5.6 5.6 0 0 0-11.2 0v.48A3 3 0 0 0 4 14v4a3 3 0 0 0 3 3h1v-2a4 4 0 0 0 8 0v2h1a3 3 0 0 0 3-3v-4a3 3 0 0 0-2.4-2.52zM12 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm-4.6 5.8l-1.3-1.3a.5.5 0 0 1 .7-.7l1.4 1.4A5.55 5.55 0 0 1 12 7a5.55 5.55 0 0 1 3.8 1.2l1.4-1.4a.5.5 0 0 1 .7.7l-1.3 1.3"/>
+                  <path d="M6 9a6 6 0 0 1 12 0v2H6V9z" opacity="0.3"/>
+                  <rect x="7" y="12" width="10" height="7" rx="1.5"/>
+                  <circle cx="9.5" cy="9" r="1"/>
+                  <circle cx="14.5" cy="9" r="1"/>
+                </svg>
+              </div>
+              <div>
+                <div class="download__card-title">Android</div>
+                <div class="download__card-subtitle" data-i18n="download.android_subtitle">APK • Android 5.0+</div>
+              </div>
+            </div>
+            <div class="download__card-links">
+              <a href="https://drive.google.com/file/d/1_4j1vTtw6zMpp3Py3MgbK0DQf74PhUWQ/view?usp=drive_link"
+                 class="btn btn--download" target="_blank" rel="noopener noreferrer"
+                 id="download-android-full">
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                  <polyline points="7 10 12 15 17 10"/>
+                  <line x1="12" y1="15" x2="12" y2="3"/>
+                </svg>
+                <span class="btn__label" data-i18n="download.full_label">Full Version</span>
+                <span class="btn__badge btn__badge--full">FULL</span>
+              </a>
+              <a href="https://drive.google.com/file/d/1jbE6wZV7ONaORosg2MVOiDaZk4kf7nW9/view?usp=drive_link"
+                 class="btn btn--download" target="_blank" rel="noopener noreferrer"
+                 id="download-android-preview">
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                  <polyline points="7 10 12 15 17 10"/>
+                  <line x1="12" y1="15" x2="12" y2="3"/>
+                </svg>
+                <span class="btn__label" data-i18n="download.preview_label">Preview</span>
+                <span class="btn__badge btn__badge--preview">PREVIEW</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Windows Card -->
+          <div class="download__card" data-animate="fade-up" data-delay="200">
+            <div class="download__card-header">
+              <div class="download__card-icon">
+                <!-- Windows SVG -->
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M3 12V6.75L9.5 5.8v6.2H3zm7-6.5L21 3v9h-11V5.5zM3 13h6.5v6.2L3 18.25V13zm7 .5h11v9l-11-2.5V13.5z"/>
+                </svg>
+              </div>
+              <div>
+                <div class="download__card-title">Windows</div>
+                <div class="download__card-subtitle" data-i18n="download.windows_subtitle">EXE • Windows 7+</div>
+              </div>
+            </div>
+            <div class="download__card-links">
+              <a href="https://drive.google.com/file/d/1a2Rwchnzhor9MFziNo3rMrGeTKrASNsc/view?usp=drive_link"
+                 class="btn btn--download" target="_blank" rel="noopener noreferrer"
+                 id="download-windows-full">
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                  <polyline points="7 10 12 15 17 10"/>
+                  <line x1="12" y1="15" x2="12" y2="3"/>
+                </svg>
+                <span class="btn__label" data-i18n="download.full_label">Full Version</span>
+                <span class="btn__badge btn__badge--full">FULL</span>
+              </a>
+              <a href="https://drive.google.com/file/d/1wigNtOEu4JzUguNELyR914V0Csgo0N-k/view?usp=drive_link"
+                 class="btn btn--download" target="_blank" rel="noopener noreferrer"
+                 id="download-windows-preview">
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                  <polyline points="7 10 12 15 17 10"/>
+                  <line x1="12" y1="15" x2="12" y2="3"/>
+                </svg>
+                <span class="btn__label" data-i18n="download.preview_label">Preview</span>
+                <span class="btn__badge btn__badge--preview">PREVIEW</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         ABOUT SECTION
+         ============================================ -->
+    <section id="about" class="section section--alt">
+      <div class="container">
+        <div class="section__header" data-animate="fade-up">
+          <h2 class="section__heading" data-i18n="about.heading">Tentang Game</h2>
+        </div>
+
+        <div class="about__content" data-animate="fade-up" data-delay="100">
+          <p class="about__desc" data-i18n="about.description">
+            Bunker Guard adalah game text-input survival dengan gaya pixel art.
+            Kamu bertugas menjaga bunker dari ancaman doppelganger yang menyamar jadi manusia.
+            Periksa setiap pengunjung, ajukan pertanyaan secara bebas melalui text input,
+            dan buat keputusan kritis — satu kesalahan bisa membahayakan seluruh bunker.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         FAQ SECTION
+         ============================================ -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section__header" data-animate="fade-up">
+          <h2 class="section__heading" data-i18n="faq.heading">FAQ</h2>
+          <p class="section__subheading" data-i18n="faq.subheading">
+            Pertanyaan yang sering ditanyakan
+          </p>
+        </div>
+
+        <div class="faq__list">
+          <!-- FAQ 1 -->
+          <div class="faq__item" data-animate="fade-up" data-delay="100">
+            <button class="faq__question" aria-expanded="false" data-i18n="faq.items.0.q">
+              Bagaimana cara install di Android?
+              <span class="faq__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </span>
+            </button>
+            <div class="faq__answer" role="region">
+              <div class="faq__answer-inner" data-i18n="faq.items.0.a">
+                Download file APK dari tombol download di atas. Buka file APK tersebut,
+                lalu izinkan instalasi dari sumber tidak dikenal di pengaturan HP kamu.
+                Setelah itu, install dan mainkan!
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq__item" data-animate="fade-up" data-delay="150">
+            <button class="faq__question" aria-expanded="false" data-i18n="faq.items.1.q">
+              Apa minimum spec untuk Windows?
+              <span class="faq__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </span>
+            </button>
+            <div class="faq__answer" role="region">
+              <div class="faq__answer-inner" data-i18n="faq.items.1.a">
+                Windows 7 ke atas, RAM minimal 2GB, dan storage kosong sekitar 500MB.
+                Game ini ringan dan bisa jalan di kebanyakan PC.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq__item" data-animate="fade-up" data-delay="200">
+            <button class="faq__question" aria-expanded="false" data-i18n="faq.items.2.q">
+              Apa bedanya Full Version vs Preview?
+              <span class="faq__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </span>
+            </button>
+            <div class="faq__answer" role="region">
+              <div class="faq__answer-inner" data-i18n="faq.items.2.a">
+                Full Version adalah game lengkap dengan semua fitur dan konten. Preview adalah
+                versi demo gratis dengan konten terbatas — cocok buat kamu yang mau coba dulu.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq__item" data-animate="fade-up" data-delay="250">
+            <button class="faq__question" aria-expanded="false" data-i18n="faq.items.3.q">
+              Apakah game ini gratis?
+              <span class="faq__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </span>
+            </button>
+            <div class="faq__answer" role="region">
+              <div class="faq__answer-inner" data-i18n="faq.items.3.a">
+                Ya! Bunker Guard gratis 100% untuk didownload dan dimainkan, baik versi Android
+                maupun Windows.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 5 -->
+          <div class="faq__item" data-animate="fade-up" data-delay="300">
+            <button class="faq__question" aria-expanded="false" data-i18n="faq.items.4.q">
+              Bagaimana cara report bug?
+              <span class="faq__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </span>
+            </button>
+            <div class="faq__answer" role="region">
+              <div class="faq__answer-inner" data-i18n="faq.items.4.a">
+                Hubungi developer melalui LinkedIn yang tertera di bagian kontak di bawah.
+                Jelaskan bug yang kamu temukan beserta langkah untuk mereproduksi-nya.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 6 -->
+          <div class="faq__item" data-animate="fade-up" data-delay="350">
+            <button class="faq__question" aria-expanded="false" data-i18n="faq.items.5.q">
+              Apakah game ini terinspirasi dari That's Not My Neighbor?
+              <span class="faq__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </span>
+            </button>
+            <div class="faq__answer" role="region">
+              <div class="faq__answer-inner" data-i18n="faq.items.5.a">
+                Konsep dasarnya mirip — memeriksa pengunjung dan mendeteksi penyusup.
+                Tapi Bunker Guard punya twist tersendiri: kamu bisa mengetik pertanyaan
+                bebas (free text-input) untuk menginterogasi pengunjung!
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         CONTACT SECTION
+         ============================================ -->
+    <section id="contact" class="section section--alt">
+      <div class="container">
+        <div class="section__header" data-animate="fade-up">
+          <h2 class="section__heading" data-i18n="contact.heading">Kontak</h2>
+          <p class="section__subheading" data-i18n="contact.subheading">
+            Hubungi developer atau ikuti update terbaru
+          </p>
+        </div>
+
+        <div class="contact__content" data-animate="fade-up" data-delay="100">
+          <!-- Social Links -->
+          <div class="contact__socials">
+            <!-- Email -->
+            <a href="mailto:aslamfikri54@gmail.com"
+               class="contact__social-link" aria-label="Email"
+               id="social-email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+              <span class="contact__social-label">Email</span>
+            </a>
+
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/asla_fikri/"
+               target="_blank" rel="noopener noreferrer"
+               class="contact__social-link" aria-label="Instagram"
+               id="social-instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/>
+              </svg>
+              <span class="contact__social-label">Instagram</span>
+            </a>
+
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/aslamul-fikri-alfirdausi"
+               target="_blank" rel="noopener noreferrer"
+               class="contact__social-link" aria-label="LinkedIn"
+               id="social-linkedin">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+              </svg>
+              <span class="contact__social-label">LinkedIn</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__text">
+        <span data-i18n="footer.copyright">© 2026 Bunker Guard. All rights reserved.</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- ============================================
+       LIGHTBOX MODAL
+       ============================================ -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" tabindex="-1">
+    <button class="lightbox__close" aria-label="Close lightbox">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="18" y1="6" x2="6" y2="18"/>
+        <line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+    <button class="lightbox__nav lightbox__nav--prev" aria-label="Previous image">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <polyline points="15 18 9 12 15 6"/>
+      </svg>
+    </button>
+    <img id="lightbox-img" class="lightbox__img" src="" alt="Screenshot preview">
+    <button class="lightbox__nav lightbox__nav--next" aria-label="Next image">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <polyline points="9 18 15 12 9 6"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Back to Top -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <!-- Scripts (before closing body) -->
+  <script src="js/i18n-data.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/faq.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

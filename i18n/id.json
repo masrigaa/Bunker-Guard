@@ -1,0 +1,103 @@
+{
+  "lang": "id",
+  "meta": {
+    "title": "Bunker Guard — Download Game Gratis",
+    "description": "Download Bunker Guard untuk Android dan Windows. Game text-input survival di mana kamu menjaga bunker dari ancaman luar. Gratis!"
+  },
+  "nav": {
+    "screenshots": "Screenshots",
+    "download": "Download",
+    "about": "Tentang",
+    "faq": "FAQ",
+    "contact": "Kontak"
+  },
+  "hero": {
+    "badge": "🎮 Tersedia untuk",
+    "badge_platforms": "Android & Windows",
+    "title": "BUNKER GUARD",
+    "subtitle": "Jaga bunker dari ancaman luar. Periksa pengunjung, ajukan pertanyaan, dan putuskan siapa yang boleh masuk — dan siapa yang harus ditolak.",
+    "cta": "Download Sekarang",
+    "cta_secondary": "Lihat Screenshots"
+  },
+  "screenshots": {
+    "heading": "Screenshots",
+    "subheading": "Intip gameplay Bunker Guard sebelum download",
+    "zoom": "Klik untuk memperbesar",
+    "captions": [
+      "Main Menu — Pixel art bunker",
+      "Gameplay — Interaksi dengan NPC melalui monitor",
+      "Gameplay — Periksa pengunjung yang datang"
+    ]
+  },
+  "download": {
+    "heading": "Download",
+    "subheading": "Pilih platform dan versi yang sesuai device kamu",
+    "full_label": "Full Version",
+    "preview_label": "Preview",
+    "full_desc": "Game lengkap — semua fitur terbuka",
+    "preview_desc": "Coba demo gratis sebelum download full",
+    "android_subtitle": "APK • Android 5.0+",
+    "windows_subtitle": "EXE • Windows 7+"
+  },
+  "about": {
+    "heading": "Tentang Game",
+    "description": "Bunker Guard adalah game text-input survival dengan gaya pixel art. Kamu bertugas menjaga bunker dari ancaman doppelganger yang menyamar jadi manusia. Periksa setiap pengunjung, ajukan pertanyaan secara bebas melalui text input, dan buat keputusan kritis — satu kesalahan bisa membahayakan seluruh bunker.",
+    "features": [
+      {
+        "icon": "⌨️",
+        "title": "Free Text-Input",
+        "desc": "Ketik pertanyaan bebas untuk menginterogasi setiap pengunjung yang datang"
+      },
+      {
+        "icon": "🔍",
+        "title": "Inspeksi Menyeluruh",
+        "desc": "Periksa dokumen, identitas, dan cerita setiap pengunjung dengan teliti"
+      },
+      {
+        "icon": "⚔️",
+        "title": "Keputusan Kritis",
+        "desc": "Satu kesalahan bisa membahayakan seluruh bunker dan penghuninya"
+      }
+    ]
+  },
+  "faq": {
+    "heading": "FAQ",
+    "subheading": "Pertanyaan yang sering ditanyakan",
+    "items": [
+      {
+        "q": "Bagaimana cara install di Android?",
+        "a": "Download file APK dari tombol download di atas. Buka file APK tersebut, lalu izinkan instalasi dari sumber tidak dikenal di pengaturan HP kamu. Setelah itu, install dan mainkan!"
+      },
+      {
+        "q": "Apa minimum spec untuk Windows?",
+        "a": "Windows 7 ke atas, RAM minimal 2GB, dan storage kosong sekitar 500MB. Game ini ringan dan bisa jalan di kebanyakan PC."
+      },
+      {
+        "q": "Apa bedanya Full Version vs Preview?",
+        "a": "Full Version adalah game lengkap dengan semua fitur dan konten. Preview adalah versi demo gratis dengan konten terbatas — cocok buat kamu yang mau coba dulu sebelum download versi full."
+      },
+      {
+        "q": "Apakah game ini gratis?",
+        "a": "Ya! Bunker Guard gratis 100% untuk didownload dan dimainkan, baik versi Android maupun Windows."
+      },
+      {
+        "q": "Bagaimana cara report bug?",
+        "a": "Hubungi developer melalui LinkedIn yang tertera di bagian kontak di bawah. Jelaskan bug yang kamu temukan beserta langkah untuk mereproduksi-nya."
+      },
+      {
+        "q": "Apakah game ini terinspirasi dari That's Not My Neighbor?",
+        "a": "Konsep dasarnya mirip — memeriksa pengunjung dan mendeteksi penyusup. Tapi Bunker Guard punya twist tersendiri: kamu bisa mengetik pertanyaan bebas (free text-input) untuk menginterogasi pengunjung!"
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Kontak",
+    "subheading": "Hubungi developer atau ikuti update terbaru",
+    "email_label": "Email"
+  },
+  "footer": {
+    "made_with": "Dibuat dengan",
+    "by": "oleh Aslamul Fikri",
+    "copyright": "© 2026 Bunker Guard. All rights reserved."
+  }
+}
